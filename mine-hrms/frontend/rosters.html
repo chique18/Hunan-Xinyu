@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rosters - Mine HRMS</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div id="app"></div>
+<main class="content"><header class="page-head"><div><p class="eyebrow">Scheduling</p><h1>Monthly Roster</h1></div><div class="actions"><button class="btn" id="print-roster">Print</button><button class="btn" id="export-roster">CSV</button><button class="btn primary" id="save-roster">Save draft</button></div></header>
+<section class="toolbar"><select id="department"><option value="">Select department</option></select><select id="month"></select><input id="year" type="number" min="2020" max="2100"><select id="roster-code"></select><button class="btn" id="load-roster">Load</button><button class="btn" id="submit-roster">Submit</button></section>
+<section class="panel roster-panel"><div id="save-status" class="save-status">No roster loaded</div><div id="roster-grid" class="roster-grid"></div></section></main>
+<script src="js/api.js"></script><script src="js/auth.js"></script><script src="js/rosters.js"></script></body></html>

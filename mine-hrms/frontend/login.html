@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mine HRMS - Sign in</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="login-body">
+<main class="login-card">
+  <div class="brand"><span class="brand-mark">MH</span><div><strong>Mine HRMS</strong><small>Human Resources Management</small></div></div>
+  <h1>Sign in</h1><p class="muted">Use your authorised company account</p>
+  <form id="login-form">
+    <label>Email<input type="email" id="email" required autocomplete="username"></label>
+    <label>Password<input type="password" id="password" required autocomplete="current-password"></label>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+  <div id="error" class="alert error hidden"></div>
+</main>
+<script src="js/api.js"></script><script src="js/auth.js"></script>
+</body></html>
